@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Last Step Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+        <a href="#" class="logo">Last Step</a>
+
+        <nav class="nav" id="nav">
+            <a href="#home">Главная</a>
+            <a href="#services">Услуги</a>
+            <a href="#tracking">Отследить</a>
+            <a href="#register">Регистрация</a>
+            <a href="#contact">Контакты</a>
+        </nav>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="container hero-inner">
+        <div class="hero-text">
+            <h1>Быстрая и удобная доставка посылок</h1>
+            <p>
+                Last Step помогает отправлять, получать и отслеживать посылки
+                быстро, безопасно и удобно.
+            </p>
+            <a href="#register" class="main-btn">Зарегистрироваться</a>
+        </div>
+
+        <div class="hero-card">
+            <div class="big-icon">📦</div>
+            <h2>Ваша посылка уже рядом</h2>
+            <p>Отслеживайте заказ в любое время.</p>
+        </div>
+    </div>
+</section>
+
+<section class="tracking" id="tracking">
+    <div class="container">
+        <div class="tracking-box">
+            <h2>Отследить посылку</h2>
+            <div class="tracking-form">
+                <input type="text" id="trackInput" placeholder="Введите трек-номер">
+                <button id="trackBtn">Найти</button>
+            </div>
+            <p id="trackResult"></p>
+        </div>
+    </div>
+</section>
+
+<section class="services" id="services">
+    <div class="container">
+        <h2 class="section-title">Наши услуги</h2>
+
+        <div class="cards">
+            <div class="card">
+                <div class="card-icon">🚚</div>
+                <h3>Курьерская доставка</h3>
+                <p>Курьер заберёт посылку и доставит её до двери.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🌍</div>
+                <h3>Международная доставка</h3>
+                <p>Отправляйте посылки в разные страны легко и безопасно.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🏢</div>
+                <h3>Для партнёров</h3>
+                <p>Специальные условия для магазинов и бизнеса.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📍</div>
+                <h3>Отделения</h3>
+                <p>Находите ближайший пункт приёма и выдачи.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="register-section" id="register">
+    <div class="container register-wrapper">
+        <div class="register-info">
+            <h2>Создайте аккаунт</h2>
+            <p>
+                Зарегистрируйтесь, чтобы сохранять свои отправления,
+                отслеживать посылки и получать уведомления.
+            </p>
+
+            <ul>
+                <li>✔ Быстрое оформление доставки</li>
+                <li>✔ История заказов</li>
+                <li>✔ SMS и email уведомления</li>
+                <li>✔ Личный кабинет клиента</li>
+            </ul>
+        </div>
+
+        <form class="register-form" id="registerForm">
+            <h2>Регистрация</h2>
+
+            <label>Имя</label>
+            <input type="text" id="name" placeholder="Введите имя">
+
+            <label>Телефон</label>
+            <input type="tel" id="phone" placeholder="+996 700 000 000">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="example@mail.com">
+
+            <label>Пароль</label>
+            <input type="password" id="password" placeholder="Введите пароль">
+
+            <label>Подтвердите пароль</label>
+            <input type="password" id="confirmPassword" placeholder="Повторите пароль">
+
+            <button type="submit">Создать аккаунт</button>
+
+            <p class="form-message" id="formMessage"></p>
+        </form>
+    </div>
+</section>
+
+<section class="steps">
+    <div class="container">
+        <h2 class="section-title">Как это работает</h2>
+
+        <div class="step-grid">
+            <div class="step">
+                <span>1</span>
+                <h3>Регистрация</h3>
+                <p>Создайте аккаунт на сайте.</p>
+            </div>
+
+            <div class="step">
+                <span>2</span>
+                <h3>Оформление</h3>
+                <p>Введите данные отправителя и получателя.</p>
+            </div>
+
+            <div class="step">
+                <span>3</span>
+                <h3>Отправка</h3>
+                <p>Передайте посылку курьеру или в отделение.</p>
+            </div>
+
+            <div class="step">
+                <span>4</span>
+                <h3>Получение</h3>
+                <p>Получатель забирает посылку.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer" id="contact">
+    <div class="container footer-grid">
+        <div>
+            <h3>Last Step</h3>
+            <p>Современный сервис доставки для клиентов и бизнеса.</p>
+        </div>
+
+        <div>
+            <h3>Контакты</h3>
+            <p>+996 700 000 000</p>
+            <p>info@laststep.com</p>
+            <p>Бишкек, Кыргызстан</p>
+        </div>
+
+        <div>
+            <h3>Меню</h3>
+            <a href="#home">Главная</a>
+            <a href="#services">Услуги</a>
+            <a href="#register">Регистрация</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
